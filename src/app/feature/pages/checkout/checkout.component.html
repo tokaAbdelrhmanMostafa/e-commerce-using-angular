@@ -1,0 +1,30 @@
+<div class="container py-5">
+
+  <form class="w-50 mx-auto bg-white p-5 shadow-lg rounded"
+        [formGroup]="checkout"
+        (ngSubmit)="onSubmit()">
+
+    <h2 class="text-center mb-4">Check Out</h2>
+    
+   
+
+    <div class="form-group m-3">
+      <label>phone</label>
+      <input type="tel" class="form-control" formControlName="tel">
+    </div>
+
+    <div class="form-group m-3">
+      <label>city</label>
+      <input type="text" class="form-control" formControlName="city">
+    </div>
+   <div class="form-group m-3">
+      <label>Details</label>
+      <input type="text" class="form-control" formControlName="Details">
+    </div>
+
+   
+
+    <button type="submit" class="btn btn-success m-3">Submit</button>
+  </form>
+</div>
+

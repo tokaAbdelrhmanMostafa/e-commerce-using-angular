@@ -1,0 +1,36 @@
+<div class="container py-5">
+  <form class="w-50 mx-auto bg-white p-5 shadow-lg rounded"
+        [formGroup]="RegisterForm"
+        (ngSubmit)="onSubmit()">
+
+    <h2 class="text-center mb-4">Register</h2>
+    <p class="text-center text-danger">{{ msg }}</p>
+
+    <div class="form-group m-3">
+      <label>User Name</label>
+      <input type="text" class="form-control" formControlName="name">
+    </div>
+
+    <div class="form-group m-3">
+      <label>Email address</label>
+      <input type="email" class="form-control" formControlName="email">
+    </div>
+
+    <div class="form-group m-3">
+      <label>Password</label>
+      <input type="password" class="form-control" formControlName="password">
+    </div>
+
+    <div class="form-group m-3">
+      <label>RePassword</label>
+      <input type="password" class="form-control" formControlName="rePassword">
+    </div>
+
+    <div class="form-group m-3">
+      <label>Phone</label>
+      <input type="text" class="form-control" formControlName="phone">
+    </div>
+
+    <button type="submit" class="btn btn-success m-3">Submit</button>
+  </form>
+</div>
